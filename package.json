@@ -1,9 +1,9 @@
 {
   "name": "aos",
-  "version": "3.0.0-beta.5",
+  "version": "3.0.0-beta.6",
   "description": "Animate on scroll library",
   "homepage": "https://michalsnik.github.io/aos/",
-  "author": "Michał Sajnóg <michal.sajnog@hotmail.com>",
+  "author": "Micha\u0142 Sajn\u00f3g <michal.sajnog@hotmail.com>",
   "license": "MIT",
   "main": "dist/aos.cjs.js",
   "module": "dist/aos.esm.js",
@@ -43,10 +43,10 @@
     "lodash.throttle": "^4.1.1"
   },
   "scripts": {
-    "build": "NODE_ENV=production rollup -c",
+    "build": "node init && NODE_ENV=production rollup -c",
     "watch": "NODE_ENV=dev rollup -c -w",
     "serve": "node ./scripts/start-server.js",
-    "dev": "npm-run-all --parallel serve watch",
+    "dev": "node init && npm-run-all --parallel serve watch",
     "test": "yarn lint && NODE_ENV=test node ./scripts/run-cypress-tests.js",
     "test:dev": "cypress open",
     "lint": "eslint src cypress demo scripts",
